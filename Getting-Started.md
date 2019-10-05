@@ -8,13 +8,13 @@ The automated installer will guide you through the setup step by step.
 
 Click on the "New Installation"
 
-(Step1 Image)
+![New Installation](https://lab.gdy.club/~mehta/ppt/step1.png)
 
 **Step2: System Requirements**
 
 The installer will automatically check for the system requirement and let you know for resolve the issue accordingly.
 
-(Step2 Image)
+![System Requirements](https://lab.gdy.club/~mehta/ppt/step2.png)
 
 **Step3: Database Connection**
 
@@ -25,7 +25,7 @@ you will be asked to provide MySQL connection information. Keep the Server Input
 Provide the admin username and password for MySQL so the application can connect to MySQL
 database.
 
-(Step3 Image)
+![Database Connection](https://lab.gdy.club/~mehta/ppt/step3.png)
 
 Note: Remember that if you provided wrong details for MySQL connection in Step 3, you will be
 redirected to an error page. Click “Retry” and provide the correct connection
@@ -35,7 +35,7 @@ information.
 
 Here you will need to enter the name for the database you want to use for openSIS. The system defaults to openSIS; you can leave it as is or give a different name.
 
-(Step4 Image)
+![Database Creation](https://lab.gdy.club/~mehta/ppt/step4.png)
 
 If you already have created a database and trying to install it again, then check the “Remove data from
 existing database” option to remove the old database.
@@ -45,7 +45,7 @@ existing database” option to remove the old database.
 In Step 5, provide the College name, begin date and end date of the College year that you are creating.
 You can also check the “Install with sample school data” option to install the sample school. 
 
-(Step5 Image)
+![College Information](https://lab.gdy.club/~mehta/ppt/step5.png)
 
 The data in the sample school will act as a guide to help you configure your own College properly.
 
@@ -54,16 +54,16 @@ The data in the sample school will act as a guide to help you configure your own
 In Step 6, enter Administrator’s First Name, Last Name, Username and Password you would like to use
 for administering openSIS. Password must have a number and special character.
 
-(Step6 Image)
+![Site Admin Account Setup](https://lab.gdy.club/~mehta/ppt/step6.png)
 
 **Step7: Complete**
 
 Finally you have your application setup and ready to use. Click on the login button and login to the
 application using the administrator Username/Password you provided during installation in step 6.
 
-(AllDone Image)
+![Complete](https://lab.gdy.club/~mehta/ppt/AllDone.png)
 
-(Login Image)
+![Login image](https://lab.gdy.club/~mehta/ppt/Login.png)
 
 Congratulations! You have successfully installed openSIS.
 
